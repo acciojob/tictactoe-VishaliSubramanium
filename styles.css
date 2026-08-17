@@ -1,1 +1,102 @@
 /*  your css code here. If applicable */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: white;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    padding-top: 10px;
+    text-align: center;
+}
+
+h1 {
+    font-family: cursive;
+    font-size: 18px;
+    margin: 0 0 6px;
+}
+
+
+#player-form {
+    width: 150px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.form-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.form-row label {
+    width: 55px;
+    font-size: 8px;
+}
+
+.form-row input {
+    width: 90px;
+    height: 13px;
+    padding: 1px 4px;
+    font-size: 8px;
+}
+
+#submit {
+    display: block;
+    width: 75px;
+    height: 18px;
+    margin: 7px auto 0;
+    font-size: 8px;
+    cursor: pointer;
+}
+
+
+#game {
+    display: none;
+    margin-top: 25px;
+}
+
+.message {
+    min-height: 12px;
+    margin: 5px 0;
+    font-size: 8px;
+}
+
+.board {
+    width: 96px;
+    height: 96px;
+    margin: 5px auto 0;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+}
+
+.cell {
+    width: 32px;
+    height: 32px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: pink;
+    border: 1px solid #999;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+    user-select: none;
+}
+
+.cell:hover {
+    background: #f7aebe;
+}
